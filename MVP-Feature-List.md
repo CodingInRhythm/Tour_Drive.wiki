@@ -5,7 +5,7 @@
 
 
 ## Pledge Supports
-* A logged-in user can support a touring artist but 'pledging support' for their album on the artists album page
+* A logged-in user can support a touring artist by 'pledging support' for their album on the artists album page
 
 ## Collection
 * 
