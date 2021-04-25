@@ -14,4 +14,6 @@
 
 * album page has:
 
-Music player and "subscribe" button               Album cover, supporters list, comments section             Bio, tour dates, headshot
+Tab with link to artist home page.
+
+Music player and "support" button     Album cover, supporters list, comments section     Disocgraphy, Bio, follow, tour dates, headshot
