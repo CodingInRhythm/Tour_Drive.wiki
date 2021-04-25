@@ -5,9 +5,12 @@
 
 * Go to User landing page with 'my collections/ 'wishlist' 'following'
 
-OR
+  Should be able to edit basic profile details: Name, location, about you, optional (link to site/blog)
+  Add/change/delete picture
 
-* Hit landing page again with different navbar where you can navigate to different album pages
+
+** User can see his purchased albums + her followed artists
+
 
 * album page has:
 
