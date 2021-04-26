@@ -21,4 +21,14 @@ This page displays a signup form.
 This page displays a home/landing page. This page will have a button to the log-in and sign-up pages
 * GET /
 
-## /TourDrive
+## /TourDrive/users/:userId
+
+This page displays user profile page which has ability to edit profile details, view collections, leave comments and view follows
+
+## /TourDrive/artists/:artistid
+
+This page display artist page with collection of albums released and sidebar with artist information and follow button
+
+## /TourDrive/albums/:albumId
+
+This page displays individual album details as described in album page feature list.  
