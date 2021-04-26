@@ -1,6 +1,6 @@
 # List of used technologies
 
-Front-end: React, Redux, Vanilla CSS
+Front-end: ReactJS, Redux, Vanilla CSS
 
 Back-End: Express server, Sequelize Database
 
