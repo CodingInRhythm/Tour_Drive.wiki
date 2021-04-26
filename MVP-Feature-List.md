@@ -15,8 +15,10 @@
 ## Dynamic Artist, album and user profile pages
 ### Artist page
     Artist page lists albums and updates when artist adds new albums
+    User can follow artist on artist page
 ### Album page
-    Album pages shows artist tour dates, discography and features music player component on left 1/3rd of display.  Middle 1/3 has album art and 'supporter mosaic'.  
+    Album pages shows music player component on left 1/3rd of display.  Middle 1/3 has album art and 'supporter mosaic'.  Right 1/3rd dynamically renders artist information, including bio, tour dates and option to follow artist.  
+
 ### User profile page
     User can view collections
     User can edit profile pic and personal details.  
