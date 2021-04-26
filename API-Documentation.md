@@ -1,8 +1,8 @@
-## Collections
+## Collections: A collection of user's supported albums.
 
 1. Create:
 
-* a logged in user defaults to having a collection of 0, so collection is created on the spot?
+* The collection joins table is created upon user signup with no entries.
 
 2. Read:
 
@@ -15,6 +15,7 @@
 * a logged-in user can add to their collection by "supporting" an album/tour.  
 
     + PUT '/api/users/:id/collection
+* a logged in user can add a comment to one row of their collections table.  
 
 4. Delete:
 
