@@ -25,7 +25,7 @@
 | description 	| varchar   	| not null      	|
 | album_art   	| text      	| not null      	|
 | artist_id   	| int       	| not null      	|
-`artist_id` references `artists table`
+* `artist_id` references `artists table`
 
 ## Song table
 | column name 	| data type 	| details       	|
@@ -36,8 +36,8 @@
 | artist_id   	| int       	| not null      	|
 | album_id    	| int       	| not null      	|
 
-`artist_id` references `artist table`
-`album_id` references `album table`
+* `artist_id` references `artist table`
+* `album_id` references `album table`
 
 ## User collection table
 | column name 	| data type 	| details       	|
