@@ -8,14 +8,15 @@
 
 * a logged-in user can access their collection when they visit their landing page.
 
-    + GET '/api/users/:id/collection
+    + GET '/api/collection/:id
 
 3. Update: 
 
 * a logged-in user can add to their collection by "supporting" an album/tour.  
 
-    + PUT '/api/users/:id/collection
+    + PUT '/api/collection/:id
 * a logged in user can add a comment to one row of their collections table.  
+    + PUT '/api/collection/:id
 
 4. Delete:
 
@@ -27,7 +28,7 @@
 
 * a logged-in user can follow an artist
      
-     + POST (SHOULD THIS BE PUT) '/api/users/:id/follows
+     + POST  '/api/users/:id/follows
 
 2. Read: 
 
@@ -35,11 +36,11 @@
 
 3. Update: 
 
-     + See the item 1. Not sure if better to be a post or a put
+     n/a
 
 4. Delete
 
-     + DELETE '/api/users/:id/follows/:followsid
+     + DELETE '/api/follows/:id
 
 ## Album Page
 
@@ -47,13 +48,13 @@
 
 * Site visitor can view an album page, featuring music player, artwork, bio, tour dates and more album/artist information.
 
-    + GET '/api/artists/:id/album/:albumid
+    + GET '/api/album/:albumid
 
 1. Read: 
 
 * Site visitor can select a song to play
 
-    + GET '/api/artists/:id/album/:albumid/:songid
+    + GET '/api/song/:id
 
 
 
