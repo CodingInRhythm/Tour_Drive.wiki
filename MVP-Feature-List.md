@@ -6,7 +6,7 @@
 * Another component, 'album player', will list each song in album and allow user to choose which songs to play
 * 'Main player' will update when another song is chosen from the the 'album player'
 
-## Pledge Supports
+## Pledge Supports/Collections
 * A logged-in user can support a touring artist by 'pledging support' for their album on the artists album page
 * When they do, album appears in users 'collections' tab on their profile page
 * After pledging support, users avi appears in album page mosaic as a 'supporter' of the album's tour drive
