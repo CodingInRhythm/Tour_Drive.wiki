@@ -6,21 +6,21 @@
 * Another component, 'album player', will list each song in album and allow user to choose which songs to play
 * 'Main player' will update when another song is chosen from the the 'album player'
 
-## User profile
-
-* User can view collections
-* User can edit profile pic and personal details.  
-* User can view followed artists. 
 ## Pledge Supports
 * A logged-in user can support a touring artist by 'pledging support' for their album on the artists album page
 * When they do, album appears in users 'collections' tab on their profile page
 * After pledging support, users avi appears in album page mosaic as a 'supporter' of the album's tour drive
 * After pledging support, user can leave comment under album listing in 'collection' tab on profile.  
 
-## Dynamic Artist and album pages
-* Artist page lists albums and updates when artist adds new albums
-* Album pages shows artist tour dates, discography and features music player component on left 1/3rd of display.  Middle 1/3 has album art and 'supporter mosaic'.  
-* 
+## Dynamic Artist, album and user profile pages
+### Artist page
+    Artist page lists albums and updates when artist adds new albums
+### Album page
+    Album pages shows artist tour dates, discography and features music player component on left 1/3rd of display.  Middle 1/3 has album art and 'supporter mosaic'.  
+### User profile page
+    User can view collections
+    User can edit profile pic and personal details.  
+    User can view followed artists. 
 
 ## Artist signup and login (Stretch)
 * Artist can signup and login, 
